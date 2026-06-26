@@ -1,0 +1,17 @@
+# Dependencies
+backend/node_modules
+frontend/node_modules
+
+# Environment variables
+backend/.env
+frontend/.env
+
+# Tests
+backend/coverage
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
